@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haskell Web Server</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Haskell Web Server</h1>
+            <p class="subtitle">A simple web server with API endpoints</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Welcome!</h2>
+                <p>This is a simple web server built with Haskell using the Scotty framework.</p>
+                <p>It serves both static files and API endpoints.</p>
+            </section>
+
+            <section class="card">
+                <h2>🔌 API Endpoints</h2>
+                <div class="api-list">
+                    <div class="api-item">
+                        <span class="method get">GET</span>
+                        <code>/api/health</code>
+                        <span class="description">Check server health</span>
+                    </div>
+                    <div class="api-item">
+                        <span class="method get">GET</span>
+                        <code>/api/users</code>
+                        <span class="description">Get all users</span>
+                    </div>
+                    <div class="api-item">
+                        <span class="method get">GET</span>
+                        <code>/api/users/:id</code>
+                        <span class="description">Get user by ID</span>
+                    </div>
+                    <div class="api-item">
+                        <span class="method post">POST</span>
+                        <code>/api/users</code>
+                        <span class="description">Create a new user</span>
+                    </div>
+                    <div class="api-item">
+                        <span class="method get">GET</span>
+                        <code>/api/echo/:text</code>
+                        <span class="description">Echo back text</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>🧪 Try It Out</h2>
+                <div class="demo-section">
+                    <button onclick="testHealth()" class="btn">Test Health Endpoint</button>
+                    <button onclick="testUsers()" class="btn">Get Users</button>
+                    <button onclick="testEcho()" class="btn">Test Echo</button>
+                </div>
+                <div id="result" class="result-box"></div>
+            </section>
+
+            <section class="card">
+                <h2>📝 Create User</h2>
+                <form id="userForm" class="user-form">
+                    <div class="form-group">
+                        <label for="userId">User ID:</label>
+                        <input type="number" id="userId" name="userId" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="userName">Name:</label>
+                        <input type="text" id="userName" name="userName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="userEmail">Email:</label>
+                        <input type="email" id="userEmail" name="userEmail" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Create User</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ using Haskell and Scotty</p>
+        </footer>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
+
